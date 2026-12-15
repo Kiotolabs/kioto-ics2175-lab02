@@ -12,3 +12,11 @@ program
 # Operating system noise
 .DS_Store
 Thumbs.db
+
+# Compiled executables
+main
+improved
+
+# Temporary editor files
+*.swp
+*.swo

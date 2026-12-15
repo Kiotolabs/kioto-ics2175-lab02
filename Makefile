@@ -1,15 +1,17 @@
 CC = gcc
 CFLAGS = -Wall -Wextra -std=c11
-TARGET = program
-SRC = main.c
 
-all: $(TARGET)
+all: main improved
 
-$(TARGET): $(SRC)
-	$(CC) $(CFLAGS) -o $(TARGET) $(SRC)
+main: main.c
+	$(CC) $(CFLAGS) -o main main.c
 
-run: $(TARGET)
-	echo "85" | ./$(TARGET)
+improved: improved.c
+	$(CC) $(CFLAGS) -o improved improved.c
+
+run: all
+	echo "85" | ./main
+	echo "72" | ./improved
 
 clean:
-	rm -f $(TARGET) *.o
+	rm -f main improved program program1 program2 *.o *.exe
