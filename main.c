@@ -2,16 +2,45 @@
 
 int main(void) {
     int mark;
+    char grade;
 
-    /* TODO: Read the mark from standard input */
-    /* Hint: scanf("%d", &mark); */
+    /* Read the mark */
+    printf("Enter your mark: ");
+    scanf("%d", &mark);
 
-    /* TODO: Determine the grade using if / else-if */
-    /* A: 80-100, B: 70-79, C: 60-69, D: 50-59, F: 0-49 */
+    /* Validate the mark */
+    if (mark < 0 || mark > 100) {
+        printf("Invalid mark!\n");
+        return 0;
+    }
 
-    /* TODO: Determine Pass or Fail */
+    /* Determine the grade */
+    if (mark >= 80) {
+        grade = 'A';
+    }
+    else if (mark >= 70) {
+        grade = 'B';
+    }
+    else if (mark >= 60) {
+        grade = 'C';
+    }
+    else if (mark >= 50) {
+        grade = 'D';
+    }
+    else {
+        grade = 'F';
+    }
 
-    /* TODO: Print "Grade: X" and "Status: Pass/Fail" */
+    /* Determine Pass or Fail */
+    if (mark >= 50) {
+        printf("Status: Pass\n");
+    }
+    else {
+        printf("Status: Fail\n");
+    }
+
+    /* Display grade */
+    printf("Grade: %c\n", grade);
 
     return 0;
 }
