@@ -111,7 +111,7 @@ Both programs were tested using the required test cases, boundary values, and in
 | 100 | A | Pass | Passed |
 | 79 | B | Pass | Passed |
 
-All eight required test cases produced the expected results.
+All eight required test cases produced the expected results in both implementations.
 
 **Evidence:** `required_test_cases.png`
 
@@ -123,7 +123,7 @@ The tested marks were:
 
 `0, 49, 50, 59, 60, 69, 70, 79, 80, 100`
 
-All ten boundary test cases produced the expected grades and pass/fail statuses.
+All ten boundary test cases produced the expected grades and pass/fail statuses in both implementations.
 
 **Evidence:** `boundary_tests.png`
 
@@ -143,30 +143,41 @@ Each invalid input produced an appropriate error message and returned exit code 
 
 ### 5.4 Testing Summary
 
-| Test category | Number of tests | Result |
+| Test category | Number of tests per program | Result |
 |---|---:|---|
 | Required test cases | 8 | All passed |
 | Boundary test cases | 10 | All passed |
 | Invalid input cases | 3 | All rejected correctly |
 | **Total** | **21** | **Successful** |
 
-Both implementations produced the same expected grading and validation behaviour.
+Both implementations produced the same expected grading and validation behaviour. Each program successfully completed all 21 test cases.
 
 ## 6. Git and GitHub Workflow
 
-Git and GitHub were used to manage the laboratory project.
+Git and GitHub were used to manage the laboratory project and submit the completed work.
 
-The repository was forked from the official Kiotolabs laboratory repository. Work was carried out in the student branch:
+The project was forked from the official Kiotolabs laboratory repository to my GitHub account. Development was carried out in the following student branch:
 
 `student/ENB211-0117/2025/lab02`
 
-The project contains the original `main.c` implementation and the additional `grading_switch.c` implementation.
+The project includes the completed `main.c` implementation using an `if/else-if` ladder and the additional `grading_switch.c` implementation using a `switch` statement.
 
-The fork evidence is provided below:
+### 6.1 GitHub Submission Details
 
-**Evidence:** `github_fork.png`
+- **Official repository:** https://github.com/Kiotolabs/kioto-ics2175-lab02
+- **Personal fork:** https://github.com/newtonotieno25-bot/kioto-ics2175-lab02
+- **Pull request:** https://github.com/Kiotolabs/kioto-ics2175-lab02/pull/43
+- **Pull request number:** #43
+- **Pull request status:** Open
+- **Base branch:** `main`
+- **Student branch:** `student/ENB211-0117/2025/lab02`
+- **Commit:** `c843138` – Complete Laboratory 02 selection and decision-making
 
-The completed work will be submitted through a pull request to the original Kiotolabs repository. The pull request link and GitHub Actions validation evidence will be added after submission and verification.
+The pull request was created from my personal fork to the official Kiotolabs repository for review. It is open and has not been merged.
+
+**Evidence:**
+- `github_fork.png`
+- `pull_request_43.png` (include after saving the screenshot)
 
 ## 7. Challenges and Troubleshooting
 
@@ -192,7 +203,7 @@ The laboratory exercise successfully demonstrated the use of selection and decis
 
 Two programs were implemented: one using `if/else-if` statements and another using a `switch` statement. Both programs correctly assigned grades, determined pass/fail status, and rejected invalid input.
 
-All 21 required, boundary, and invalid-input tests produced the expected behaviour. The exercise strengthened my understanding of decision-making structures, program testing, and version control.
+All 21 required, boundary, and invalid-input tests produced the expected behaviour in each implementation. The exercise strengthened my understanding of decision-making structures, program testing, and version control.
 
 ## 10. Appendix: Evidence
 
@@ -200,4 +211,15 @@ All laboratory screenshots are stored in:
 
 `report/screenshots/`
 
-The evidence includes program source code, program execution, required test cases, boundary tests, invalid input tests, and the GitHub fork.
+The evidence includes:
+
+1. `main_source_01.png` – First part of the main program source code.
+2. `main_source_02.png` – Remaining part of the main program source code.
+3. `required_test_cases.png` – Results of the eight required test cases.
+4. `boundary_tests.png` – Results of the ten boundary test cases.
+5. `invalid_inputs_output.png` – Results of invalid input testing.
+6. `grading_switch_01.png` – First part of the switch implementation.
+7. `grading_switch_02.png` – Second part of the switch implementation.
+8. `grading_switch_03.png` – Final part of the switch implementation.
+9. `github_fork.png` – Evidence of the personal GitHub fork.
+10. `pull_request_43.png` – Evidence of Pull Request #43 (include after saving the screenshot).
